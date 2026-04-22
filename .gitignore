@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+*.log
+
+# Node (if ever used locally)
+node_modules/
+npm-debug.log*
+
+# Vercel
+.vercel/
+test.txt
+images/test_write.txt

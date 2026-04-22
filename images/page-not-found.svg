@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#f5f8fc"/>
+  <text x="200" y="130" text-anchor="middle" font-family="sans-serif" font-size="80" fill="#a0b4c8">404</text>
+  <text x="200" y="175" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#6b8a9e">Page not found</text>
+  <circle cx="200" cy="220" r="20" fill="#d0e0ee" opacity="0.5"/>
+  <circle cx="160" cy="235" r="12" fill="#d0e0ee" opacity="0.35"/>
+  <circle cx="240" cy="232" r="15" fill="#d0e0ee" opacity="0.4"/>
+</svg>
